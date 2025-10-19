@@ -1,0 +1,15 @@
+{
+  "latestVersion": "1.2.0",
+  "latestCode": 120, 
+  "minSupportedVersion": "1.0.0",
+  "minSupportedCode": 100,
+  "downloadUrl": "https://github.com/<owner>/<repo>/releases/download/v1.2.0/app-release.apk",
+  "releaseNotes": [
+    "修复画中画遮挡问题",
+    "新增日夜主题切换",
+    "优化启动性能"
+  ],
+  "forceUpdate": false,
+  "signatureSha256": "OPTIONAL_SHA256_OF_APK",
+  "publishedAt": "2025-10-19T08:00:00Z"
+}
